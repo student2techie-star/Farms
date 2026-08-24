@@ -9,7 +9,7 @@ import { CartProvider } from './context/CartContext.jsx';
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <BrowserRouter basename="/farm_website/">
+    <BrowserRouter basename="/Farms/">
       <ThemeProvider>
         <LanguageProvider>
           <CartProvider>
